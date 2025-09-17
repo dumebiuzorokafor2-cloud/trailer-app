@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieTrailers - Watch the Latest Movie Trailers</title>
+    <meta name="description" content="Watch the latest movie trailers and discover upcoming films">
+    <link rel="stylesheet" href="style.css">
+
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <i class="fas fa-film"></i>
+                    <span>MovieTrailers</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#trending" class="nav-link">Trending</a>
+                    <a href="#new-releases" class="nav-link">New Releases</a>
+                    <a href="#genres" class="nav-link">Genres</a>
+                </div>
+                <button class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title">Discover Amazing Movie Trailers</h1>
+                <p class="hero-subtitle">Watch the latest trailers and get excited for upcoming releases</p>
+                <div class="hero-search">
+                    <input type="text" placeholder="Search for movies..." class="search-input" id="search-input">
+                    <button class="search-btn" id="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filters">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="action">Action</button>
+                    <button class="filter-btn" data-category="comedy">Comedy</button>
+                    <button class="filter-btn" data-category="drama">Drama</button>
+                    <button class="filter-btn" data-category="sci-fi">Sci-Fi</button>
+                    <button class="filter-btn" data-category="horror">Horror</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Movies Grid -->
+        <section class="movies-section" id="trending">
+            <div class="container">
+                <h2 class="section-title">Featured Trailers</h2>
+                <div class="movies-grid" id="movies-grid">
+                    <!-- Movie cards will be dynamically populated -->
+                </div>
+                <div class="load-more-container">
+                    <button class="load-more-btn" id="load-more-btn">Load More Movies</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Modal -->
+        <div class="video-modal" id="video-modal">
+            <div class="modal-content">
+                <button class="modal-close" id="modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+                <div class="video-container">
+                    <video id="trailer-video" controls playsinline webkit-playsinline>
+                        <source id="video-source" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="movie-details">
+                    <h3 class="movie-title" id="modal-movie-title"></h3>
+                    <p class="movie-description" id="modal-movie-description"></p>
+                    <div class="movie-meta">
+                        <span class="movie-year" id="modal-movie-year"></span>
+                        <span class="movie-rating" id="modal-movie-rating"></span>
+                        <span class="movie-genre" id="modal-movie-genre"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-film"></i>
+                    <span>MovieTrailers</span>
+                </div>
+                <p class="footer-text">Discover the latest movie trailers and stay updated with upcoming releases.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
